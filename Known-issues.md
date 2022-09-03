@@ -8,4 +8,5 @@
 ## Players' playing positions.
 - It is filled to the best of my knowledge. 
 
-## Underperformance in continental cups. During test, all teams that have continental tournaments tend to lose their games when they are favored to win by a large margin. I cannot seem to fix it. 
+## Underperformance in continental cups. 
+- During test, all teams that have continental tournaments tend to lose their games when they are favored to win by a large margin. I cannot seem to fix it. 
